@@ -9,7 +9,8 @@ The Integrated Assignment Environment (IAE) is designed to empower educators wit
 ## Meet The Team
 | @nimetts                       | @hilldandi                       | @furkanmar                       | @cansuarslangiray                       | @CerenYilmaz5                       |
 | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| ![nimet](https://github.com/furkanmar/CE316_IAE/assets/105327029/8cbba060-8fa8-41d5-8e21-a1a107643082)     Nimet Seyrek| ![ezgi](https://github.com/furkanmar/CE316_IAE/assets/105327029/8a99d3a6-8d2d-4489-9d63-32474ca433f3)  Fatma Ezgi Erkat| ![furki](https://github.com/furkanmar/CE316_IAE/assets/105327029/d9db4666-7a7f-4a8b-ac97-23f092666a60)     Furkan Marifoğlu| ![cansu](https://github.com/furkanmar/CE316_IAE/assets/105327029/94fc2e90-ef29-4364-bfc1-b308bb084c18)     Cansu Arslangiray| ![boğa çerçevesiz](https://github.com/furkanmar/CE316_IAE/assets/105327029/9ed4401f-f47e-42b5-982b-98414735b292)     Ceren Yılmaz
+| ![nimet](https://github.com/furkanmar/CE316_IAE/assets/105327029/8cbba060-8fa8-41d5-8e21-a1a107643082)     Nimet Seyrek| ![ezgi](https://github.com/furkanmar/CE316_IAE/assets/105327029/8a99d3a6-8d2d-4489-9d63-32474ca433f3)  Fatma Ezgi Erkat| ![furki](https://github.com/furkanmar/CE316_IAE/assets/105327029/d9db4666-7a7f-4a8b-ac97-23f092666a60)     Furkan Marifoğlu| ![cansu](https://github.com/furkanmar/CE316_IAE/assets/105327029/94fc2e90-ef29-4364-bfc1-b308bb084c18)     Cansu Arslangiray| ![ceren](https://github.com/furkanmar/CE316_IAE/assets/105327029/6f1df231-9064-4d9b-bcfc-dc87e50f440a)     Ceren Yılmaz
+
 
 
 
